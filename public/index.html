@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Parallel Image Processing</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🧠 Parallel Image Processing</h1>
+    <form id="uploadForm" enctype="multipart/form-data">
+      <label>Select an Image:</label>
+      <input type="file" name="image" id="image" accept="image/*" required />
+
+      <label>Choose Operation:</label>
+      <select name="operation" id="operation">
+        <option value="grayscale">Grayscale</option>
+        <option value="blur">Blur</option>
+        <option value="edge">Edge Detection</option>
+      </select>
+
+      <label>Processing Mode:</label>
+      <select name="mode" id="mode">
+        <option value="parallel">Parallel</option>
+        <option value="sequential">Sequential</option>
+      </select>
+
+      <button type="submit">Process Image</button>
+    </form>
+
+    <div id="output">
+      <h2>Result</h2>
+      <img id="preview" src="" alt="Processed Image will appear here" />
+      <a id="downloadLink" href="#" download="processed.png" hidden>⬇️ Download Processed Image</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
